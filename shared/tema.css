@@ -1,0 +1,9 @@
+/* Estética Nueva Era: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#F3F7F6; --paper2:#DFEBE8; --field:#FFFFFF;
+  --ink:#173634; --soft:#3C5654; --muted:#546C6A;
+  --line:#C8DAD6; --edge:#6C8884;
+  --accent:#1E5B57; --accent2:#154542; --on:#FFFFFF; --accent-t:#1E5B57;
+  --disp:'Marcellus',Georgia,serif; --sans:'Nunito Sans',system-ui,sans-serif;
+  --dw:400; --ds:1.05; --ds3:1.05; --ls:-.01em; --r:28px; --rb:999px;
+}

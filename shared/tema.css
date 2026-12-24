@@ -1,9 +1,9 @@
 /* Estética Nueva Era: colores y letras. Cambiá acá y cambia toda la web */
 :root{
-  --paper:#F3F7F6; --paper2:#DFEBE8; --field:#FFFFFF;
-  --ink:#173634; --soft:#3C5654; --muted:#546C6A;
-  --line:#C8DAD6; --edge:#6C8884;
-  --accent:#1E5B57; --accent2:#154542; --on:#FFFFFF; --accent-t:#1E5B57;
-  --disp:'Marcellus',Georgia,serif; --sans:'Nunito Sans',system-ui,sans-serif;
-  --dw:400; --ds:1.05; --ds3:1.05; --ls:-.01em; --r:28px; --rb:999px;
+  --paper:#FFFAF7; --paper2:#FDEFE6; --field:#FFFFFF;
+  --ink:#171311; --soft:#483E39; --muted:#685B54;
+  --line:#EBD5C8; --edge:#927F75;
+  --accent:#171311; --accent2:#8A3F22; --on:#FDEFE6; --accent-t:#8A3F22;
+  --disp:'Italiana',Georgia,serif; --sans:'Albert Sans',system-ui,sans-serif;
+  --dw:400; --ds:1.14; --ds3:1.14; --ls:-.01em; --r:28px; --rb:999px;
 }

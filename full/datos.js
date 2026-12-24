@@ -6,6 +6,23 @@ window.NEG={
  "tel": "03416523747",
  "pre": "tratamiento-",
  "unico": 1,
+ "mano": {
+  "act": [
+   [
+    "#tw",
+    "#st"
+   ],
+   [
+    ".p-trat [data-sumar]",
+    "dl div:last-child dd"
+   ]
+  ],
+  "ped": [
+   ".lar",
+   "turno.html",
+   "Elegir horario"
+  ]
+ },
  "sumado": "sumado a tu turno",
  "items": [
   {
